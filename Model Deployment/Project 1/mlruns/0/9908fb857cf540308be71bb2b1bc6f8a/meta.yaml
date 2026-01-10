@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/murph/OneDrive/Documents/MS%20Data%20Analytics/08_D602%20Deployment/D602%20WD/Task%202/mlruns/0/9908fb857cf540308be71bb2b1bc6f8a/artifacts
+end_time: 1742418265696
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9908fb857cf540308be71bb2b1bc6f8a
+run_name: receptive-pig-802
+run_uuid: 9908fb857cf540308be71bb2b1bc6f8a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1742418251754
+status: 3
+tags: []
+user_id: murph

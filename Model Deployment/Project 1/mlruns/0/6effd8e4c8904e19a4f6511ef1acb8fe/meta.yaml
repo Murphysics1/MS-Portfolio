@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/murph/OneDrive/Documents/MS%20Data%20Analytics/08_D602%20Deployment/D602%20WD/Task%202/mlruns/0/6effd8e4c8904e19a4f6511ef1acb8fe/artifacts
+end_time: 1742432794000
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6effd8e4c8904e19a4f6511ef1acb8fe
+run_name: youthful-ant-620
+run_uuid: 6effd8e4c8904e19a4f6511ef1acb8fe
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1742432771452
+status: 3
+tags: []
+user_id: murph

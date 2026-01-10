@@ -1,0 +1,7 @@
+23:39:52 INFO Imported data stored in dataframe
+23:39:52 INFO Data filtered for Atlanta
+23:39:52 INFO Rows that cannot be computed have been removed
+23:39:52 INFO Arrival delays calculated
+23:39:52 INFO Data types converted
+23:39:52 INFO Data Filtered and Cleaned
+23:39:52 INFO Exported to cleaned_data.csv

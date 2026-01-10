@@ -1,0 +1,4 @@
+17:02:31 INFO File read into dataframe
+17:02:31 INFO Columns renamed
+17:02:31 INFO Data Imported and Formatted
+17:02:31 INFO Data Exported to imported_data.csv

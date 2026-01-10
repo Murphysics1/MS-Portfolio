@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/murph/OneDrive/Documents/MS%20Data%20Analytics/08_D602%20Deployment/D602%20WD/Task%202/mlruns/853174323328011299/4967a7bbc5f5452e93e7c9754af4cc32/artifacts
+end_time: 1742430627836
+entry_point_name: ''
+experiment_id: '853174323328011299'
+lifecycle_stage: active
+run_id: 4967a7bbc5f5452e93e7c9754af4cc32
+run_name: Training Run Number 4
+run_uuid: 4967a7bbc5f5452e93e7c9754af4cc32
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1742430627777
+status: 3
+tags: []
+user_id: murph

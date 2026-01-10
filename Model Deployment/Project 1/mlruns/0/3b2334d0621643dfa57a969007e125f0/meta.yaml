@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/murph/OneDrive/Documents/MS%20Data%20Analytics/08_D602%20Deployment/D602%20WD/Task%202/mlruns/0/3b2334d0621643dfa57a969007e125f0/artifacts
+end_time: 1742431424102
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 3b2334d0621643dfa57a969007e125f0
+run_name: persistent-mule-533
+run_uuid: 3b2334d0621643dfa57a969007e125f0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1742430848781
+status: 3
+tags: []
+user_id: murph

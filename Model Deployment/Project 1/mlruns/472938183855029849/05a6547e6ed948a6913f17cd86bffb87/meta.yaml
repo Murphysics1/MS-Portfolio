@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/murph/OneDrive/Documents/MS%20Data%20Analytics/08_D602%20Deployment/D602%20WD/Task%202/mlruns/472938183855029849/05a6547e6ed948a6913f17cd86bffb87/artifacts
+end_time: 1742528401628
+entry_point_name: ''
+experiment_id: '472938183855029849'
+lifecycle_stage: active
+run_id: 05a6547e6ed948a6913f17cd86bffb87
+run_name: Run started at 23:39
+run_uuid: 05a6547e6ed948a6913f17cd86bffb87
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1742528399155
+status: 3
+tags: []
+user_id: murph

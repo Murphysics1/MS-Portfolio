@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/murph/OneDrive/Documents/MS%20Data%20Analytics/08_D602%20Deployment/D602%20WD/Task%202/mlruns/0/5d2d78e557c8443a95f6cef4f5b623b9/artifacts
+end_time: 1742417886027
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5d2d78e557c8443a95f6cef4f5b623b9
+run_name: rebellious-horse-568
+run_uuid: 5d2d78e557c8443a95f6cef4f5b623b9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1742417866911
+status: 3
+tags: []
+user_id: murph

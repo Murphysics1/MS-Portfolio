@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/murph/OneDrive/Documents/MS%20Data%20Analytics/08_D602%20Deployment/D602%20WD/Task%202/mlruns/0/1068c1aada9b48caa26579d005571b7e/artifacts
+end_time: 1742432539219
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 1068c1aada9b48caa26579d005571b7e
+run_name: angry-finch-32
+run_uuid: 1068c1aada9b48caa26579d005571b7e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1742432522861
+status: 3
+tags: []
+user_id: murph
